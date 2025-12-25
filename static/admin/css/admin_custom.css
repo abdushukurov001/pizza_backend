@@ -1,0 +1,585 @@
+/* Pizza Delivery Admin Panel - Custom Styling */
+
+/* Root Colors */
+:root {
+  --primary-color: #ff6b35;
+  --primary-dark: #ff4500;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #17a2b8;
+  --light-bg: #f8f9fa;
+  --border-color: #ddd;
+}
+
+/* Body & General */
+body {
+  background-color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Header Styling */
+#header {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 20px;
+  border-bottom: 4px solid var(--primary-dark);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#header a,
+#header a:visited,
+#header h1,
+#header h1 a,
+#header h1 a:visited,
+#header h2 {
+  color: white;
+  text-decoration: none;
+}
+
+#header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+#header a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Content Area */
+#content {
+  background: white;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Changelist */
+#changelist {
+  background: white;
+  padding: 20px;
+}
+
+/* Modules (Sections) */
+.module {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.module h2 {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 15px 20px;
+  margin: 0;
+  border-bottom: 3px solid var(--primary-dark);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.module table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.module table tr td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.module table tr:last-child td {
+  border-bottom: none;
+}
+
+.module table tr:hover {
+  background: var(--light-bg);
+}
+
+.module table a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.module table a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* Buttons */
+.button,
+input[type="submit"],
+input[type="button"],
+button,
+.submit-row input[type="submit"],
+.submit-row input[type="button"] {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(255, 107, 53, 0.2);
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.35);
+  background: linear-gradient(135deg, var(--primary-dark) 0%, #ff3300 100%);
+}
+
+.button:active,
+input[type="submit"]:active,
+input[type="button"]:active,
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(255, 107, 53, 0.2);
+}
+
+.button.default {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+}
+
+/* Form Fieldsets */
+fieldset {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: var(--light-bg);
+}
+
+fieldset h2 {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 12px 15px;
+  margin: -20px -20px 15px -20px;
+  border-radius: 5px 5px 0 0;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="url"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="time"],
+input[type="search"],
+textarea,
+select {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+input[type="url"]:focus,
+input[type="date"]:focus,
+input[type="datetime-local"]:focus,
+input[type="time"]:focus,
+input[type="search"]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 6px rgba(255, 107, 53, 0.25);
+  outline: none;
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+table thead th {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  border: none;
+  font-size: 14px;
+}
+
+table thead th a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+table thead th a:hover {
+  text-decoration: underline;
+}
+
+table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+table tbody tr:hover {
+  background-color: var(--light-bg);
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+table tbody tr:nth-child(even):hover {
+  background-color: #f0f0f0;
+}
+
+table tbody td {
+  padding: 12px 15px;
+  font-size: 14px;
+}
+
+/* Checkbox styling */
+input[type="checkbox"],
+input[type="radio"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+}
+
+/* Messages */
+.messagelist {
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.messagelist li {
+  padding: 15px 20px;
+  font-size: 14px;
+  border-left: 4px solid;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.messagelist .success {
+  background: #d4edda;
+  border-left-color: var(--success-color);
+  color: #155724;
+}
+
+.messagelist .warning {
+  background: #fff3cd;
+  border-left-color: var(--warning-color);
+  color: #856404;
+}
+
+.messagelist .error {
+  background: #f8d7da;
+  border-left-color: var(--danger-color);
+  color: #721c24;
+}
+
+.messagelist .info {
+  background: #d1ecf1;
+  border-left-color: var(--info-color);
+  color: #0c5460;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+a:visited {
+  color: var(--primary-color);
+}
+
+/* Pagination */
+.pagination {
+  text-align: center;
+  margin: 30px 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.pagination a,
+.pagination span {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 0 3px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.pagination a:hover {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.pagination .this-page {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  border-color: var(--primary-dark);
+}
+
+.pagination .step-links {
+  margin: 20px 0;
+}
+
+/* Submit Row */
+.submit-row {
+  padding: 15px 20px;
+  border-top: 1px solid var(--border-color);
+  background: var(--light-bg);
+  border-radius: 0 0 6px 6px;
+  text-align: center;
+}
+
+.submit-row p {
+  margin: 10px 0;
+}
+
+/* Inline Admin */
+.inline-related {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.inline-related h3 {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 12px 15px;
+  margin: -20px -20px 15px -20px;
+  border-radius: 5px 5px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.inline-related.tabular tbody td {
+  padding: 10px 12px;
+}
+
+/* Filters */
+#changelist-filter {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+#changelist-filter h2 {
+  background: linear-gradient(
+    135deg,
+    var(--primary-color) 0%,
+    var(--primary-dark) 100%
+  );
+  color: white;
+  padding: 15px 20px;
+  margin: 0;
+  border-bottom: 3px solid var(--primary-dark);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#changelist-filter ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#changelist-filter li {
+  margin: 0;
+  padding: 10px 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+#changelist-filter li:last-child {
+  border-bottom: none;
+}
+
+#changelist-filter li a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+#changelist-filter li a:hover {
+  color: var(--primary-dark);
+}
+
+#changelist-filter .selected a {
+  color: var(--primary-dark);
+  font-weight: 700;
+  border-left: 3px solid var(--primary-color);
+  padding-left: 17px;
+  margin-left: -20px;
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  background: var(--light-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 15px 20px;
+  font-size: 14px;
+  border-radius: 6px 6px 0 0;
+}
+
+.breadcrumbs a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+/* Search Bar */
+#searchbar {
+  background: white;
+  border: 2px solid var(--primary-color);
+  border-radius: 5px;
+  padding: 8px;
+  margin-bottom: 20px;
+}
+
+#searchbar input {
+  border: none;
+  padding: 8px;
+  width: 200px;
+}
+
+/* Help Text */
+.help {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* Error Messages */
+.errorlist {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.errorlist li {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #content {
+    margin: 10px;
+  }
+
+  #header {
+    padding: 15px;
+  }
+
+  #header h1 {
+    font-size: 22px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  table thead th,
+  table tbody td {
+    padding: 8px;
+  }
+
+  .button,
+  input[type="submit"],
+  input[type="button"] {
+    padding: 8px 15px;
+    font-size: 12px;
+  }
+}
